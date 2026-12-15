@@ -1,2 +1,37 @@
-# obsidian-linendarker
-Deeper Linen Obsidian theme with near-black dark mode
+# LinenDarker
+
+> 更深的 Linen —— 保留 Linen 精致的排版与图标，把暗色模式压到近黑，让内容更突出。
+
+LinenDarker 基于 [Linen](https://github.com/dhikon/Linen) v1.2.0（作者 Ramakrishna，MIT 许可）修改而来。它完整保留 Linen 的布局、文件图标、圆角卡片和「跟随主题色」的配色逻辑，只把暗色模式的背景进一步压深，做成近黑背景 + 深灰面板的高对比观感。
+
+## 效果预览
+
+> 市场页建议在此插入截图（仓库根目录 `screenshot.png`）。可分别截取：明亮模式的文件树、暗色模式的编辑区、开启了图标的文件列表。
+
+## 主要改动（相对原版 Linen）
+
+- **更深的暗色背景**：窗口框架压到纯黑 `#000000`，主背景 `#1c1c1c`、侧栏/面板 `#111111`、卡片 `#1c1c1c`，层次比原版更分明。
+- **代码块适配暗色**：代码块背景 `#262626`、边框 `#333333`，与近黑背景协调，不刺眼。
+- **更清晰的文档树引导线**：文件夹缩进引导线用 `mono-100` 与背景色 40% 混合（比原版更白），层级关系在暗色下更容易辨认。
+- **配色依旧跟随主题色**：强调色、标签、激活态等继续沿用 Obsidian 的主题色（accent），改主题色时整体自动跟随，不写死蓝色。
+- **保留 Linen 的一切**：Bases 表格样式、圆角卡片、文件/文件夹图标、字体与排版、callout、Canvas 等全部保持原版行为。
+
+## 安装
+
+- **从社区市场（进入目录后）**：设置 → 外观 → 主题 → 管理社区主题 → 搜索 `LinenDarker` → 安装并启用。
+- **手动安装**：把 `theme.css` 和 `manifest.json` 复制到 `<仓库>/.obsidian/themes/LinenDarker/`，然后在 设置 → 外观 → 主题 中选择 LinenDarker。
+
+## 自定义
+
+- **主题色**：在 Obsidian 的 外观 设置里调整「强调色」，本主题会跟随，无需改 CSS。
+- **引导线深浅**：编辑 `theme.css` 中 `--linen-guide-color`（约 977 行）里的百分比——数值越大越白。
+- **背景深浅**：文件末尾 `.theme-dark` 块（约 4606 行起）集中定义了所有暗色背景变量，可直接调整。
+
+## 版本
+
+- **1.0.0**：基于 Linen v1.2.0，加入近黑暗色模式、代码块与引导线适配。
+
+## 许可与致谢
+
+MIT 许可 —— 详见 [LICENSE](LICENSE) 与 [LICENSE-UPSTREAM](LICENSE-UPSTREAM)。
+原版 Linen © Ramakrishna，本修改版 © 2026 liuziddd。原版字体与图标依据其各自许可（SIL OFL 等）随 `theme.css` 一同分发，声明见 CSS 文件头部。
